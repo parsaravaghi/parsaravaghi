@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Parsa Ravaghi 👋
 
-<!--
-**parsaravaghi/parsaravaghi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer passionate about building scalable and maintainable systems.
 
-Here are some ideas to get you started:
+🔹 Experienced with NestJS, TypeScript, and Microservices Architecture
+🔹 Working with PostgreSQL and MySQL databases
+🔹 Interested in Distributed Systems, System Design, and Cloud Technologies
+🔹 Focused on writing clean, efficient, and production-ready code
+🔹 Always learning and exploring new backend technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+* NestJS
+* TypeScript
+* Node.js
+* PostgreSQL
+* MySQL
+* typeorm
+* Docker
+* REST APIs
+* Microservices
+
+### Current Goal
+
+Building robust backend services and continuously improving my software architecture and system design skills.
